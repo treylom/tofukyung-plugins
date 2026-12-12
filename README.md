@@ -34,6 +34,8 @@
 
 플러그인 설치나 업데이트 후에는 Claude Code를 다시 시작하면 가장 안정적으로 반영됩니다.
 
+> **⭐ GitHub 별 한 번 묻기**: km(Knowledge Manager)와 prompt-engineering-skills 는 설정이나 첫 사용이 끝나면 «유용하셨다면 GitHub 별을 눌러 주시겠어요?»를 **예/아니오로 한 번** 여쭙니다. **예**를 고르셨을 때만 여러분의 `gh` 로그인으로 그 플러그인 저장소와 이 마켓플레이스 저장소에 별을 누르고(이름을 질문에 밝힘), 아니오·무응답·`gh` 미설치·로그인 안 됨이면 아무것도 누르지 않습니다. 한 번 답하시면 다시 묻지 않습니다(답 기록 = `~/.local/state/tofukyung-star/`). 토큰은 받거나 저장하지 않습니다.
+
 ### ChatGPT (Codex CLI)
 
 같은 저장소가 Codex 플러그인 마켓플레이스도 겸합니다 — 스킬 규격이 [Agent Skills 오픈 표준](https://agentskills.io)으로 동일하기 때문입니다.
