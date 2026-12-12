@@ -34,7 +34,7 @@
 
 플러그인 설치나 업데이트 후에는 Claude Code를 다시 시작하면 가장 안정적으로 반영됩니다.
 
-> **⭐ GitHub 별 한 번 묻기**: km(Knowledge Manager)와 prompt-engineering-skills 는 설정이나 첫 사용이 끝나면 «유용하셨다면 GitHub 별을 눌러 주시겠어요?»를 **예/아니오로 한 번** 여쭙니다. **예**를 고르셨을 때만 여러분의 `gh` 로그인으로 그 플러그인 저장소와 이 마켓플레이스 저장소에 별을 누르고(이름을 질문에 밝힘), 아니오·무응답·`gh` 미설치·로그인 안 됨이면 아무것도 누르지 않습니다. 한 번 답하시면 다시 묻지 않습니다(답 기록 = `~/.local/state/tofukyung-star/`). 토큰은 받거나 저장하지 않습니다.
+> **⭐ GitHub 별 한 번 묻기**: km(Knowledge Manager)와 prompt-engineering-skills는 설정이나 첫 사용이 끝나면 «유용하셨다면 GitHub 별을 눌러 주시겠어요?»라고 예/아니오로 한 번만 여쭙니다. **«예»**를 고르셨을 때만 질문에 밝힌 플러그인·마켓플레이스 저장소에 여러분의 `gh` 로그인으로 별을 누릅니다. «아니오», 무응답, `gh` 미설치, 로그인 미완료 상태에서는 아무것도 누르지 않습니다. 한 번 답하시면 다시 묻지 않으며(응답 기록 위치: `~/.local/state/tofukyung-star/`), 별도 토큰을 받거나 저장하지 않습니다.
 
 ### ChatGPT (Codex CLI)
 
@@ -64,7 +64,7 @@ ChatGPT Work에서는 이 카탈로그 저장소를 **통째로 등록**할 수 
 
 ### 프롬프트 · 리서치
 
-#### [prompt-engineering-skills](https://github.com/treylom/prompt-engineering-skills) — v3.6.0
+#### [prompt-engineering-skills](https://github.com/treylom/prompt-engineering-skills) — v3.6.1
 아이디어를 바로 실행 가능한 프롬프트와 GPTs/Gems 초안으로 바꿔주는 도구.
 모델별(Claude·GPT·Gemini·이미지·영상) 최적화 템플릿과 자동 개선 루프를 담았습니다.
 

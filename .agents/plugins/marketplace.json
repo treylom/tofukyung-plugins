@@ -12,7 +12,7 @@
         "source": "url",
         "url": "https://github.com/treylom/prompt-engineering-skills.git"
       },
-      "version": "3.6.0"
+      "version": "3.6.1"
     },
     {
       "name": "km",
@@ -21,7 +21,7 @@
         "source": "url",
         "url": "https://github.com/treylom/knowledge-manager.git"
       },
-      "version": "1.8.16"
+      "version": "1.8.20"
     },
     {
       "name": "tofu-at",
