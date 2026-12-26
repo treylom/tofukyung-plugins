@@ -8,7 +8,7 @@
 각 플러그인은 단독으로도 쓸 수 있습니다. 함께 쓰면 조사부터 실행, 기록까지 이어집니다.
 기업용 툴 번들이 아니라 개인 개발자가 실전에서 다듬어 온 작업 습관과 자동화를 바로 가져다 쓰는 데 초점을 맞췄습니다.
 
-플러그인은 모두 15개입니다. 이 저장소는 설치 목록(마켓플레이스)만 관리합니다. 각 플러그인의 내용과 버전은 각 저장소에 있습니다.
+플러그인은 모두 16개입니다. 이 저장소는 설치 목록(마켓플레이스)만 관리합니다. 각 플러그인의 내용과 버전은 각 저장소에 있습니다.
 
 ## Quick Start
 
@@ -47,12 +47,13 @@ codex plugin add km@tofukyung-plugins
 
 설치 후 Codex를 다시 시작합니다.
 
-Codex에서 다른 점은 네 가지입니다.
+Codex에서 다른 점은 다음과 같습니다.
 
 - `lesson` 은 Codex에서 `lesson-skill` 이라는 이름으로 설치합니다.
 - `skills-2.0-upgrade` 는 Codex에서 `skills-2-0-upgrade` 라는 이름으로 설치합니다. 플러그인 이름에 점을 쓸 수 없기 때문입니다.
 - `tofable-kit` 은 지금 Codex에서 설치되지 않습니다. 목록의 이름과 플러그인 안의 이름(`tofu-harness`)이 달라 Codex가 거절합니다.
 - `qwen3-tts-claude-skill` 은 Claude Code용 명령입니다. Codex에서는 설치되어도 실리는 기능이 없습니다.
+- `kakao-wiki` 는 Codex 목록에 없습니다. 시험해 보니 설치는 되지만 스킬이 실리지 않았습니다.
 
 ### ChatGPT Work
 
@@ -86,9 +87,9 @@ Claude Code 창에서 다음 순서로 고릅니다.
 ### 켜기 전에 알아 두실 점
 
 - **이 마켓플레이스에서 설치한 모든 플러그인에 적용됩니다.** 플러그인 하나만 골라 켤 수는 없습니다.
-- 훅이나 MCP 서버를 켜는 플러그인(km, ouroboros, thiscode, thiscodex, searchflow)도 함께 바뀝니다. 새 버전이 올라오면 여러분 컴퓨터에서 도는 코드가 바뀝니다.
+- 훅이나 MCP 서버를 켜는 플러그인(km, ouroboros, thiscode, searchflow)도 함께 바뀝니다. 새 버전이 올라오면 여러분 컴퓨터에서 도는 코드가 바뀝니다.
 - 공식 문서에 따르면, 대화창에서 첫 메시지를 보낸 뒤 10분 안에 새 버전을 확인합니다. 받은 버전은 `/reload-plugins` 를 입력하거나 다시 시작하면 반영됩니다.
-- `DISABLE_AUTOUPDATER=1` 처럼 업데이트를 끄는 환경 변수가 있으면 플러그인 자동 업데이트도 꺼집니다. 플러그인만 켜 두려면 `FORCE_AUTOUPDATE_PLUGINS=1` 을 함께 둡니다.
+- `DISABLE_AUTOUPDATER=1` 처럼 업데이트를 끄는 환경 변수가 있으면 플러그인 자동 업데이트도 꺼집니다. 이때는 «Turn on auto-update» 메뉴도 보이지 않습니다. 플러그인만 켜 두려면 `FORCE_AUTOUPDATE_PLUGINS=1` 을 함께 둡니다.
 - 자동 업데이트가 새 버전을 가져오는 과정은 저희가 직접 시험하지 못했습니다. 위 설명은 Claude Code 공식 문서를 따른 것입니다.
 
 ### 지금 바로 모두 올리기
@@ -136,7 +137,6 @@ claude plugin install km@tofukyung-plugins
 | `prompt-engineering-skills@prompt-engineering-skills` | `prompt-engineering-skills@tofukyung-plugins` |
 | `tofu-harness@tofu-harness` | `tofable-kit@tofukyung-plugins` |
 | `thiscode@thiscode-marketplace` | `thiscode@tofukyung-plugins` |
-| `thiscodex@thiscodex` | `thiscodex@tofukyung-plugins` |
 | `tofu-at@tofu-at` | `tofu-at@tofukyung-plugins` |
 | `clone-n-write@clone-n-write` | `clone-n-write@tofukyung-plugins` |
 | `lesson@lesson-skill` | `lesson@tofukyung-plugins` |
@@ -144,6 +144,8 @@ claude plugin install km@tofukyung-plugins
 | `skills-2.0-upgrade@skills-2.0-upgrade` | `skills-2.0-upgrade@tofukyung-plugins` |
 | `tofu-hostinger@tofu-hostinger` | `tofu-hostinger@tofukyung-plugins` |
 | `ouroboros@ouroboros-tofu` | `ouroboros@tofukyung-plugins` |
+
+`thiscodex` 는 Codex용이라 위 표에 없습니다. Claude Code에 설치해 두셨다면 지우기만 하고 다시 설치하지 마세요. Codex에서는 `codex plugin remove thiscodex@thiscodex` 뒤에 `codex plugin add thiscodex@tofukyung-plugins` 로 옮깁니다.
 
 ## Plugins
 
@@ -161,7 +163,7 @@ claude plugin install km@tofukyung-plugins
 - [Q00/ouroboros](https://github.com/Q00/ouroboros)(MIT)를 treylom이 갈라 고친 판(`km-main`)입니다. 원본을 만든 사람은 Q00입니다.
 - **MCP 서버 2개와 훅을 켭니다.** 실행에는 `uv`(`uvx`)와 Node.js가 필요합니다. 처음 켤 때 코드를 내려받습니다.
 - 익명 사용 통계를 보냅니다. `DO_NOT_TRACK=1` 로 끌 수 있습니다. 자세한 내용은 저장소의 `TELEMETRY.md` 에 있습니다.
-- **원본 ouroboros와 함께 설치하지 마세요.** 이름이 같습니다. `searchflow` 플러그인과도 함께 설치하지 마세요. MCP 서버 이름이 겹칩니다.
+- **원본 ouroboros와 함께 설치하지 마세요.** 이름이 같습니다. `searchflow` 플러그인과도 함께 설치하지 마세요. 같은 조사 기능이 두 벌 실립니다. Codex에서는 MCP 서버 이름이 겹쳐 하나만 남습니다.
 
 #### [searchflow](https://github.com/treylom/searchflow) — 보관용 옛 판
 예전의 단독 SearchFlow입니다(옛 이름 deep-research). 더 갱신하지 않습니다. 새로 설치한다면 `ouroboros` 를 쓰세요.
@@ -175,6 +177,15 @@ Knowledge Manager. 웹·PDF·소셜 자료를 모아 Obsidian과 Notion 흐름�
 #### [tofugraph](https://github.com/treylom/tofugraph)
 Obsidian 지식 그래프 위에 GraphRAG 검색을 얹고 관리하는 도구.
 검색까지 쓰려면 `sentence-transformers` 를 따로 설치해야 합니다. 저장소 안내를 먼저 보세요.
+
+#### [kakao-wiki](https://github.com/treylom/kakao-wiki)
+카카오톡 대화방 내용을 모아 Obsidian 노트로 정리하고, 원하면 요약을 보내는 스킬. Python 3.9 이상이 필요합니다.
+
+- macOS는 카카오톡의 대화 내보내기를 자동으로 실행합니다. Windows·WSL은 직접 내보낸 파일을 넣는 방식입니다. Windows 자동 내보내기는 실험 단계입니다.
+- 수집 결과를 저장할 폴더(`--out`)와 로그인 정보 파일은 플러그인 폴더 밖에 두세요. 업데이트하면 플러그인 폴더가 새 것으로 바뀝니다.
+- 버전 번호를 따로 두지 않습니다. 저장소에 커밋이 올라올 때마다 새 버전으로 봅니다.
+- 저장소를 내려받아 스킬 폴더에 넣어 쓰고 계셨다면 둘 중 하나만 두세요.
+- Claude Code에서 설치되고 스킬이 실리는 것까지 확인했습니다. 이 방식으로 대화방을 실제로 수집해 보지는 않았습니다.
 
 ### 글쓰기 · 콘텐츠
 
@@ -218,11 +229,15 @@ Codex에서는 `skills-2-0-upgrade` 입니다.
 
 #### [thiscode](https://github.com/treylom/ThisCode)
 Claude Code 작업 환경(Discord·Slack 봇, tmux, 훅, 운영 규칙)을 셋업해주는 번들.
-설치하면 훅이 켜집니다.
+설치하면 훅이 함께 들어옵니다. 훅은 Discord 봇 세션(`DISCORD_STATE_DIR` 이 있는 세션)에서만 동작하고, 그 밖의 세션에서는 아무 일도 하지 않습니다.
 
 #### [thiscodex](https://github.com/treylom/ThisCodex)
 Codex CLI 에이전트를 Claude Code 봇처럼 운영하게 해주는 번들. 페르소나·vault 규율·멀티에이전트 규칙을 담았습니다.
-설치하면 훅이 켜집니다. thiscode와 함께 쓰면 Claude·Codex 혼성 팀을 만들 수 있습니다.
+thiscode와 함께 쓰면 Claude·Codex 혼성 팀을 만들 수 있습니다.
+
+- **Codex CLI용입니다. Claude Code에는 설치하지 마세요.** 훅이 Codex 쪽 경로 변수를 써서, Claude Code에서는 세션을 켤 때와 글을 보낼 때 훅이 실패합니다(2.1.346에서 확인).
+- 이미 Claude Code에 설치하셨다면 `claude plugin uninstall thiscodex@tofukyung-plugins --keep-data` 로 지우세요.
+- Codex에서는 설치하면 스킬이 실립니다. 플러그인 설치만으로 훅과 봇이 동작하는지는 확인하지 않았습니다. 봇 설정은 저장소 안내를 따르세요.
 
 #### [tofu-hostinger](https://github.com/treylom/tofu-hostinger)
 Hostinger VPS에 Claude Code 봇을 올리는 과정을 한 단계씩 안내해 주는 도구.
@@ -230,10 +245,9 @@ Hostinger VPS에 Claude Code 봇을 올리는 과정을 한 단계씩 안내해 
 
 ## 다른 방법으로 설치하는 것
 
-아래는 이 마켓플레이스에 없습니다. 각 저장소의 안내를 따라 설치합니다. 여기서 켠 자동 업데이트는 적용되지 않습니다.
+아래는 이 마켓플레이스에 없습니다. 저장소의 안내를 따라 설치합니다. 여기서 켠 자동 업데이트는 적용되지 않습니다.
 
 - [mod-for-slack](https://github.com/treylom/mod-for-slack) — Slack에서 Claude Code 봇과 함께 일하는 도구. 저장소를 내려받아 설치 스크립트를 실행합니다.
-- [kakao-wiki](https://github.com/treylom/kakao-wiki) — 저장소를 내려받아 설치합니다.
 
 ## 시너지 가이드
 

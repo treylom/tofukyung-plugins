@@ -96,7 +96,7 @@
     },
     {
       "name": "thiscode",
-      "description": "Claude Code 작업 환경(Discord·Slack 봇, tmux, 훅, 운영 규칙)을 셋업해주는 번들. 설치하면 훅이 켜집니다",
+      "description": "Claude Code 작업 환경(Discord·Slack 봇, tmux, 훅, 운영 규칙)을 셋업해주는 번들. 훅은 Discord 봇 세션에서만 동작합니다",
       "source": {
         "source": "url",
         "url": "https://github.com/treylom/ThisCode.git"
@@ -104,7 +104,7 @@
     },
     {
       "name": "thiscodex",
-      "description": "Codex CLI 에이전트를 Claude Code 봇처럼 운영하게 해주는 페르소나·규율 번들. 설치하면 훅이 켜집니다",
+      "description": "Codex CLI 에이전트를 Claude Code 봇처럼 운영하게 해주는 페르소나·규율 번들. Codex CLI 용입니다. Claude Code 에는 설치하지 마세요(훅이 실패합니다)",
       "source": {
         "source": "url",
         "url": "https://github.com/treylom/ThisCodex.git"
