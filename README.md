@@ -8,7 +8,7 @@
 각 플러그인은 단독으로도 쓸 수 있습니다. 함께 쓰면 조사부터 실행, 기록까지 이어집니다.
 기업용 도구 묶음이 아니라 개인 개발자가 실전에서 다듬어 온 작업 습관과 자동화를 바로 가져다 쓰는 데 초점을 맞췄습니다.
 
-플러그인은 모두 16개입니다. 이 저장소는 설치 목록(마켓플레이스)만 관리합니다. 각 플러그인의 내용과 버전은 각 저장소에 있습니다.
+플러그인은 모두 16개입니다(Claude Code에 15개, Codex에 14개). 이 저장소는 설치 목록(마켓플레이스)만 관리합니다. 각 플러그인의 내용과 버전은 각 저장소에 있습니다.
 
 ## Quick Start
 
@@ -53,8 +53,8 @@ Codex에서 다른 점은 다음과 같습니다.
 - `skills-2.0-upgrade` 는 Codex에서 `skills-2-0-upgrade` 라는 이름으로 설치합니다. 플러그인 이름에 점을 쓸 수 없기 때문입니다.
 - `tofable-kit` 은 Codex에서 `tofu-harness` 라는 이름으로 설치합니다. 스킬만 설치됩니다.
 - `cc-codex-lessons` 는 Codex에 설치하면 도움말만 들어오고 본 강의 스킬은 설치되지 않습니다. Codex에서는 [저장소](https://github.com/treylom/lesson-cc-codex)를 내려받아 그 폴더에서 시작하세요.
-- `qwen3-tts-claude-skill` 은 Claude Code용 명령입니다. Codex에서는 설치되어도 쓸 수 있는 기능이 없습니다.
-- `kakao-wiki` 는 Codex 목록에 없습니다. 시험해 보니 설치는 되지만 스킬이 정상 등록되지 않았습니다.
+- `qwen3-tts-claude-skill` 은 Claude Code용 명령이라 Codex 목록에 없습니다.
+- `kakao-wiki` 도 Codex 목록에 없습니다. 시험해 보니 설치는 되지만 스킬이 정상 등록되지 않았습니다.
 
 ### ChatGPT Work
 
@@ -121,15 +121,45 @@ codex plugin marketplace upgrade tofukyung-plugins
 플러그인 저장소를 마켓플레이스로 따로 등록해 설치하셨다면, 이 마켓플레이스로 옮기시길 권합니다.
 **같은 플러그인을 두 곳에서 중복 설치하지 마세요.** 특히 km이 중복 설치되면 한쪽의 자동 실행(훅)이 동작하지 않습니다.
 
-터미널에서 예전 플러그인을 먼저 지우고 새로 설치합니다. `--keep-data` 는 플러그인이 저장한 데이터를 남깁니다.
+예전 것을 바로 지우지 말고, **먼저 끄고 새로 설치해 본 다음에** 지우세요. 아래는 km의 예입니다. Claude Code 밖의 터미널에 한 줄씩 입력합니다.
+
+1. 지금 설치된 이름과 범위를 확인합니다. `Scope` 에 나온 값(`user`, `project`, `local`)을 기억해 두세요.
 
 ```bash
-claude plugin uninstall km@knowledge-manager --keep-data
+claude plugin list
+```
+
+2. 예전 것을 끄고, 이 마켓플레이스에서 새로 설치합니다.
+
+```bash
+claude plugin disable km@knowledge-manager
 claude plugin marketplace add treylom/tofukyung-plugins
 claude plugin install km@tofukyung-plugins
 ```
 
-이 순서는 공식 문서를 따른 것이며 지우는 단계는 직접 실행해 확인하지 않았습니다.
+`Scope` 가 `project` 나 `local` 이었다면 그 프로젝트 폴더에서 입력하고, 끄는 줄과 설치하는 줄 끝에 `--scope project` 처럼 같은 범위를 붙입니다. 붙이지 않으면 새 것이 `user` 범위에 설치됩니다.
+
+3. `claude plugin list` 를 다시 입력해 예전 것은 `disabled`, 새 것은 `enabled` 인지 봅니다. Claude Code를 다시 시작해 평소처럼 써 봅니다.
+
+4. 잘 되면 예전 것을 지웁니다. 범위가 `user` 가 아니었다면 여기에도 `--scope` 를 붙입니다.
+
+```bash
+claude plugin uninstall km@knowledge-manager --keep-data
+```
+
+**문제가 있으면 되돌리세요.** 4번을 하기 전이라면 `claude plugin disable km@tofukyung-plugins` 와 `claude plugin enable km@knowledge-manager` 두 줄로 예전 상태가 됩니다.
+
+**데이터는 이렇게 됩니다.** Claude Code는 플러그인이 저장한 데이터를 설치 이름마다 다른 폴더(`~/.claude/plugins/data/` 아래)에 둡니다. `--keep-data` 는 예전 폴더를 지우지 않고 남길 뿐, 새 이름의 폴더로 옮겨 주지는 않습니다. 2026-12-27에 이 목록에 있는 플러그인 16개의 코드를 찾아보니 이 폴더에 데이터를 저장하는 것은 없었습니다. km의 설정(`km-config.json`)과 노트는 여러분의 폴더에 있어서 그대로 쓰입니다.
+
+예전 버전이 남긴 파일이 있는지 보려면 4번을 하기 전에 아래처럼 확인하세요. 폴더 이름은 설치 이름의 `@` 를 `-` 로 바꾼 것입니다.
+
+```bash
+ls -A ~/.claude/plugins/data/km-knowledge-manager
+```
+
+폴더가 없거나 비어 있으면 옮길 것이 없습니다. 파일이 있으면 지우기 전에 그 폴더를 다른 곳에 복사해 두고, 필요한 파일을 새 폴더(`~/.claude/plugins/data/km-tofukyung-plugins`)에 복사한 뒤 새 플러그인이 읽는지 확인하세요. 4번을 하기 전이라면 예전 폴더가 그대로 있으니, 되돌릴 때는 예전 플러그인만 다시 켜면 됩니다.
+
+끄기, 새로 설치하기, 되돌리기는 `user` 범위에서 직접 해 보고 확인했습니다. `project`·`local` 범위와 지우는 단계는 공식 문서를 따른 것이며 직접 확인하지 못했습니다.
 새 플러그인이 잘 동작하는 것을 확인하기 전에는 예전 마켓플레이스를 삭제하지 마세요. 마켓플레이스를 삭제하면 거기서 설치한 플러그인과 데이터가 함께 지워질 수 있습니다.
 
 | 예전 설치 이름 | 새 설치 이름 |
@@ -146,7 +176,7 @@ claude plugin install km@tofukyung-plugins
 | `tofu-hostinger@tofu-hostinger` | `tofu-hostinger@tofukyung-plugins` |
 | `ouroboros@ouroboros-tofu` | `ouroboros@tofukyung-plugins` |
 
-`thiscodex` 는 Codex용이라 위 표에 없습니다. Claude Code에 설치해 두셨다면 지우기만 하고 다시 설치하지 마세요. Codex에서는 `codex plugin remove thiscodex@thiscodex` 뒤에 `codex plugin add thiscodex@tofukyung-plugins` 로 옮깁니다.
+`thiscodex` 는 Codex용이라 위 표에 없습니다. Claude Code에 설치해 두셨다면 [아래 thiscodex 설명](#thiscodex)처럼 지우기만 하세요. Codex에서는 `codex plugin remove thiscodex@thiscodex` 뒤에 `codex plugin add thiscodex@tofukyung-plugins` 로 옮깁니다.
 
 ## Plugins
 
@@ -198,7 +228,7 @@ Obsidian 지식 그래프에 관계 기반 검색(GraphRAG)을 추가해 관리�
 
 #### [qwen3-tts-claude-skill](https://github.com/treylom/qwen3-tts-claude-skill)
 Qwen3-TTS 설치와 음성 합성 화면(WebUI) 실행을 돕는 명령입니다.
-Claude Code에서 `/qwen3-tts-claude-skill:qwen3-tts` 로 실행합니다. 설치 스크립트는 Linux·WSL 기준으로 작성돼 있습니다.
+Claude Code에서 `/qwen3-tts-claude-skill:qwen3-tts install` 처럼 실행합니다. Codex에서는 쓸 수 없습니다. 설치 스크립트는 Linux·WSL 기준으로 작성돼 있습니다.
 
 ### 학습
 
@@ -237,8 +267,8 @@ Claude Code 작업 환경(Discord·Slack 봇, 다중 터미널 tmux, 자동 실�
 Codex CLI 에이전트를 Claude Code 봇처럼 운영하게 해 주는 도구 묶음입니다. 페르소나·Obsidian 볼트 규칙·다중 에이전트 협업 규칙을 담았습니다.
 thiscode와 함께 쓰면 Claude·Codex 혼성 팀을 만들 수 있습니다.
 
-- **Codex CLI용입니다. Claude Code에는 설치하지 마세요.** 자동 실행(훅)이 Codex 전용 경로 변수를 쓰기 때문에, Claude Code에서는 세션을 열거나 메시지를 보낼 때 오류가 납니다(2.1.346에서 확인).
-- 이미 Claude Code에 설치하셨다면 `claude plugin uninstall thiscodex@tofukyung-plugins --keep-data` 로 지우세요.
+- **Codex CLI용이라 Claude Code 목록에서는 뺐습니다.** 자동 실행(훅)이 Codex 전용 경로 변수를 쓰기 때문에, Claude Code에서는 세션을 열거나 메시지를 보낼 때 오류가 납니다(2.1.346에서 확인).
+- 전에 Claude Code에 설치하셨다면 `claude plugin uninstall thiscodex@tofukyung-plugins --keep-data` 로 지우세요.
 - Codex에 설치하면 스킬이 정상 등록됩니다. 플러그인 설치만으로 훅과 봇이 동작하는지는 확인하지 않았습니다. 봇 설정은 저장소 안내를 따르세요.
 
 #### [tofu-hostinger](https://github.com/treylom/tofu-hostinger)
