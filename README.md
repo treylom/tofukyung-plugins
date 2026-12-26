@@ -4,9 +4,9 @@
 
 **AI를 업무에 녹이고 싶은 사람들을 위한 Claude Code · Codex 플러그인 모음입니다.**
 
-혼자 더 빠르게 배우고, 자료를 정리하고, 프롬프트를 다듬고, 글과 워크플로우를 실제 결과물로 바꾸는 흐름을 하나의 저장소에 담았습니다.
+혼자 더 빠르게 배우고, 자료를 정리하고, 프롬프트를 다듬고, 글과 작업 절차를 실제 결과물로 바꾸는 흐름을 하나의 저장소에 담았습니다.
 각 플러그인은 단독으로도 쓸 수 있습니다. 함께 쓰면 조사부터 실행, 기록까지 이어집니다.
-기업용 툴 번들이 아니라 개인 개발자가 실전에서 다듬어 온 작업 습관과 자동화를 바로 가져다 쓰는 데 초점을 맞췄습니다.
+기업용 도구 묶음이 아니라 개인 개발자가 실전에서 다듬어 온 작업 습관과 자동화를 바로 가져다 쓰는 데 초점을 맞췄습니다.
 
 플러그인은 모두 16개입니다. 이 저장소는 설치 목록(마켓플레이스)만 관리합니다. 각 플러그인의 내용과 버전은 각 저장소에 있습니다.
 
@@ -22,7 +22,7 @@
 /plugin marketplace add treylom/tofukyung-plugins
 ```
 
-2. 원하는 플러그인을 설치합니다. `이름@tofukyung-plugins` 꼴로 적습니다.
+2. 원하는 플러그인을 설치합니다. `이름@tofukyung-plugins` 형식으로 적습니다.
 
 ```bash
 /plugin install km@tofukyung-plugins
@@ -32,9 +32,9 @@
 
 4. 자동 업데이트를 켜 두시길 권합니다. 방법은 바로 아래에 있습니다.
 
-터미널에서 설치하려면 `claude plugin marketplace add treylom/tofukyung-plugins` 와 `claude plugin install km@tofukyung-plugins` 를 씁니다.
+Claude Code 밖의 터미널에서 설치하려면 `claude plugin marketplace add treylom/tofukyung-plugins` 와 `claude plugin install km@tofukyung-plugins` 를 입력합니다.
 
-> **⭐ GitHub 별 한 번 묻기**: km(Knowledge Manager)와 prompt-engineering-skills는 설정이나 첫 사용이 끝나면 «유용하셨다면 GitHub 별을 눌러 주시겠어요?»라고 예/아니오로 한 번만 여쭙니다. **«예»**를 고르셨을 때만 질문에 밝힌 플러그인·마켓플레이스 저장소에 여러분의 `gh` 로그인으로 별을 누릅니다. «아니오», 무응답, `gh` 미설치, 로그인 미완료 상태에서는 아무것도 누르지 않습니다. 한 번 답하시면 다시 묻지 않으며(응답 기록 위치: `~/.local/state/tofukyung-star/`), 별도 토큰을 받거나 저장하지 않습니다.
+> **⭐ GitHub 별 한 번 묻기**: km(Knowledge Manager)와 prompt-engineering-skills는 설정이나 첫 사용이 끝나면 «유용하셨다면 GitHub 별을 눌러 주시겠어요?»라고 예/아니오로 한 번만 여쭙니다. **«예»**를 고르셨을 때만 질문에 밝힌 플러그인·마켓플레이스 저장소에 여러분의 GitHub CLI(`gh`) 로그인으로 별을 누릅니다. «아니오»를 고르거나 답하지 않았을 때, `gh`가 설치되어 있지 않거나 로그인되지 않았을 때는 아무것도 누르지 않습니다. 한 번 답하시면 다시 묻지 않으며(응답 기록 위치: `~/.local/state/tofukyung-star/`), 별도 토큰을 받거나 저장하지 않습니다.
 
 ### ChatGPT (Codex CLI)
 
@@ -51,20 +51,20 @@ Codex에서 다른 점은 다음과 같습니다.
 
 - `lesson` 은 Codex에서 `lesson-skill` 이라는 이름으로 설치합니다.
 - `skills-2.0-upgrade` 는 Codex에서 `skills-2-0-upgrade` 라는 이름으로 설치합니다. 플러그인 이름에 점을 쓸 수 없기 때문입니다.
-- `tofable-kit` 은 Codex에서 `tofu-harness` 라는 이름으로 설치합니다. 스킬만 실립니다.
-- `cc-codex-lessons` 는 Codex에 설치하면 도움말만 실리고 본 강의 스킬은 실리지 않습니다. Codex에서는 [저장소](https://github.com/treylom/lesson-cc-codex)를 받아 그 폴더에서 시작하세요.
-- `qwen3-tts-claude-skill` 은 Claude Code용 명령입니다. Codex에서는 설치되어도 실리는 기능이 없습니다.
-- `kakao-wiki` 는 Codex 목록에 없습니다. 시험해 보니 설치는 되지만 스킬이 실리지 않았습니다.
+- `tofable-kit` 은 Codex에서 `tofu-harness` 라는 이름으로 설치합니다. 스킬만 설치됩니다.
+- `cc-codex-lessons` 는 Codex에 설치하면 도움말만 들어오고 본 강의 스킬은 설치되지 않습니다. Codex에서는 [저장소](https://github.com/treylom/lesson-cc-codex)를 내려받아 그 폴더에서 시작하세요.
+- `qwen3-tts-claude-skill` 은 Claude Code용 명령입니다. Codex에서는 설치되어도 쓸 수 있는 기능이 없습니다.
+- `kakao-wiki` 는 Codex 목록에 없습니다. 시험해 보니 설치는 되지만 스킬이 정상 등록되지 않았습니다.
 
 ### ChatGPT Work
 
 ChatGPT Work에서는 이 저장소를 **통째로 등록**할 수 있습니다. 2026-07에 실제 기기에서 확인했고, 그 뒤로는 다시 확인하지 않았습니다.
-등록 화면의 출처에 `https://github.com/treylom/tofukyung-plugins`를 넣고, **Git ref에 `master`를 직접 입력**하세요. 폼 기본값이 `main`이라 그대로 두면 등록에 실패합니다.
+등록 화면의 출처에 `https://github.com/treylom/tofukyung-plugins`를 넣고, **Git ref에 `master`를 직접 입력**하세요. 입력 칸 기본값이 `main`이라 그대로 두면 등록에 실패합니다.
 같은 플러그인을 이 저장소와 개별 저장소 양쪽에서 설치하면 스킬 목록에 같은 이름이 두 개 보입니다. 한쪽에서만 설치하세요.
 
 ## 자동 업데이트를 켜 두시길 권합니다
 
-Claude Code는 외부 마켓플레이스의 자동 업데이트를 처음에 꺼 둡니다. 켜 두지 않으면 고친 내용이 직접 업데이트할 때까지 오지 않습니다.
+Claude Code는 외부 마켓플레이스의 자동 업데이트를 처음에 꺼 둡니다. 켜 두지 않으면 직접 업데이트하기 전까지 새 버전과 수정 내용이 반영되지 않습니다.
 
 ### 켜는 방법
 
@@ -88,14 +88,14 @@ Claude Code 창에서 다음 순서로 고릅니다.
 ### 켜기 전에 알아 두실 점
 
 - **이 마켓플레이스에서 설치한 모든 플러그인에 적용됩니다.** 플러그인 하나만 골라 켤 수는 없습니다.
-- 훅이나 MCP 서버를 켜는 플러그인(km, ouroboros, thiscode, searchflow)도 함께 바뀝니다. 새 버전이 올라오면 여러분 컴퓨터에서 도는 코드가 바뀝니다.
+- 자동 실행 장치(훅)나 외부 도구 연결(MCP 서버)을 켜는 플러그인(km, ouroboros, thiscode, searchflow)도 함께 바뀝니다. 새 버전이 올라오면 여러분 컴퓨터에서 실행되는 코드가 바뀝니다.
 - 공식 문서에 따르면, 대화창에서 첫 메시지를 보낸 뒤 10분 안에 새 버전을 확인합니다. 받은 버전은 `/reload-plugins` 를 입력하거나 다시 시작하면 반영됩니다.
-- `DISABLE_AUTOUPDATER=1` 처럼 업데이트를 끄는 환경 변수가 있으면 플러그인 자동 업데이트도 꺼집니다. 이때는 «Turn on auto-update» 메뉴도 보이지 않습니다. 플러그인만 켜 두려면 `FORCE_AUTOUPDATE_PLUGINS=1` 을 함께 둡니다.
+- `DISABLE_AUTOUPDATER=1` 처럼 업데이트를 끄는 환경 변수가 있으면 플러그인 자동 업데이트도 꺼집니다. 이때는 «Turn on auto-update» 메뉴도 보이지 않습니다. 플러그인만 켜 두려면 `FORCE_AUTOUPDATE_PLUGINS=1` 을 함께 설정합니다.
 - 자동 업데이트가 새 버전을 가져오는 과정은 저희가 직접 시험하지 못했습니다. 위 설명은 Claude Code 공식 문서를 따른 것입니다.
 
-### 지금 바로 모두 올리기
+### 지금 바로 모두 업데이트하기
 
-Claude Code 창에서 다음 순서로 고릅니다. 이 마켓플레이스에서 설치한 플러그인이 함께 올라갑니다.
+Claude Code 창에서 다음 순서로 고릅니다. 이 마켓플레이스에서 설치한 플러그인이 함께 최신 버전으로 업데이트됩니다.
 
 `/plugin` → Marketplaces → tofukyung-plugins → Update marketplace
 
@@ -106,7 +106,7 @@ claude plugin marketplace update tofukyung-plugins
 claude plugin update km@tofukyung-plugins
 ```
 
-첫 줄은 목록만 새로 받습니다. 설치한 플러그인은 둘째 줄이 올립니다.
+첫 줄은 목록만 새로 받습니다. 설치한 플러그인은 둘째 줄이 업데이트합니다.
 
 ### Codex
 
@@ -119,9 +119,9 @@ codex plugin marketplace upgrade tofukyung-plugins
 ## 예전 저장소별 마켓플레이스에서 옮기기
 
 플러그인 저장소를 마켓플레이스로 따로 등록해 설치하셨다면, 이 마켓플레이스로 옮기시길 권합니다.
-**같은 플러그인을 두 벌 두지 마세요.** 특히 km이 두 벌이면 한쪽의 훅이 실행되지 않습니다.
+**같은 플러그인을 두 곳에서 중복 설치하지 마세요.** 특히 km이 중복 설치되면 한쪽의 자동 실행(훅)이 동작하지 않습니다.
 
-터미널에서 옛 것을 먼저 지우고 새로 설치합니다. `--keep-data` 는 플러그인이 저장한 데이터를 남깁니다.
+터미널에서 예전 플러그인을 먼저 지우고 새로 설치합니다. `--keep-data` 는 플러그인이 저장한 데이터를 남깁니다.
 
 ```bash
 claude plugin uninstall km@knowledge-manager --keep-data
@@ -130,7 +130,7 @@ claude plugin install km@tofukyung-plugins
 ```
 
 이 순서는 공식 문서를 따른 것이며 지우는 단계는 직접 실행해 확인하지 않았습니다.
-새 것이 잘 도는 것을 확인하기 전에는 옛 마켓플레이스를 삭제하지 마세요. 마켓플레이스를 삭제하면 거기서 설치한 플러그인과 데이터가 함께 지워질 수 있습니다.
+새 플러그인이 잘 동작하는 것을 확인하기 전에는 예전 마켓플레이스를 삭제하지 마세요. 마켓플레이스를 삭제하면 거기서 설치한 플러그인과 데이터가 함께 지워질 수 있습니다.
 
 | 예전 설치 이름 | 새 설치 이름 |
 |---|---|
@@ -150,99 +150,99 @@ claude plugin install km@tofukyung-plugins
 
 ## Plugins
 
-제목은 설치할 때 쓰는 이름입니다.
+각 항목의 제목이 설치할 때 쓰는 이름입니다.
 
 ### 프롬프트 · 리서치
 
 #### [prompt-engineering-skills](https://github.com/treylom/prompt-engineering-skills)
-아이디어를 바로 실행 가능한 프롬프트와 GPTs/Gems 초안으로 바꿔주는 도구.
+아이디어를 바로 실행할 수 있는 프롬프트와 GPTs/Gems 초안으로 바꿔 주는 도구입니다.
 모델별(Claude·GPT·Gemini·이미지·영상) 최적화 템플릿과 자동 개선 루프를 담았습니다.
 
 #### [ouroboros](https://github.com/treylom/ouroboros/tree/km-main)
-요청을 인터뷰로 다듬고 실행·평가까지 이어 주는 도구. 최신 SearchFlow(근거를 모아 인용이 달린 보고서를 만드는 조사 기능)가 들어 있습니다.
+요청을 인터뷰로 다듬고 실행·평가까지 이어 주는 도구입니다. 최신 SearchFlow(근거를 모아 인용이 달린 보고서를 만드는 조사 기능)가 들어 있습니다.
 
-- [Q00/ouroboros](https://github.com/Q00/ouroboros)(MIT)를 treylom이 갈라 고친 판(`km-main`)입니다. 원본을 만든 사람은 Q00입니다.
-- **MCP 서버 2개와 훅을 켭니다.** 실행에는 `uv`(`uvx`)와 Node.js가 필요합니다. 처음 켤 때 코드를 내려받습니다.
+- [Q00/ouroboros](https://github.com/Q00/ouroboros)(MIT)를 treylom이 가져와 수정한 버전(포크, `km-main`)입니다. 원본을 만든 사람은 Q00입니다.
+- **외부 도구 연결(MCP 서버) 2개와 자동 실행(훅)을 켭니다.** 실행에는 `uv`(`uvx`)와 Node.js가 필요합니다. 처음 켤 때 코드를 내려받습니다.
 - 익명 사용 통계를 보냅니다. `DO_NOT_TRACK=1` 로 끌 수 있습니다. 자세한 내용은 저장소의 `TELEMETRY.md` 에 있습니다.
-- **원본 ouroboros와 함께 설치하지 마세요.** 이름이 같습니다. `searchflow` 플러그인과도 함께 설치하지 마세요. 같은 조사 기능이 두 벌 실립니다. Codex에서는 MCP 서버 이름이 겹쳐 하나만 남습니다.
+- **원본 ouroboros와 함께 설치하지 마세요.** 이름이 같습니다. `searchflow` 플러그인과도 함께 설치하지 마세요. 같은 조사 기능이 중복으로 설치됩니다. Codex에서는 MCP 서버 이름이 겹쳐 하나만 남습니다.
 
-#### [searchflow](https://github.com/treylom/searchflow) — 보관용 옛 판
-예전의 단독 SearchFlow입니다(옛 이름 deep-research). 더 갱신하지 않습니다. 새로 설치한다면 `ouroboros` 를 쓰세요.
+#### [searchflow](https://github.com/treylom/searchflow) — 보관용 구버전
+예전의 단독 SearchFlow입니다(옛 이름 deep-research). 더 이상 업데이트하지 않으므로 새로 설치한다면 `ouroboros` 를 쓰세요.
 
 ### 지식 정리 · 기록
 
 #### [km](https://github.com/treylom/knowledge-manager)
-Knowledge Manager. 웹·PDF·소셜 자료를 모아 Obsidian과 Notion 흐름에 맞게 정리하고, 볼트를 검색해주는 도구.
-훅 1개를 켭니다.
+Knowledge Manager. 웹·PDF·소셜 자료를 모아 Obsidian과 Notion 흐름에 맞게 정리하고, Obsidian 저장소(볼트)를 검색해 주는 도구입니다.
+자동 실행(훅) 1개를 켭니다.
 
 #### [tofugraph](https://github.com/treylom/tofugraph)
-Obsidian 지식 그래프 위에 GraphRAG 검색을 얹고 관리하는 도구.
+Obsidian 지식 그래프에 관계 기반 검색(GraphRAG)을 추가해 관리하는 도구입니다.
 검색까지 쓰려면 `sentence-transformers` 를 따로 설치해야 합니다. 저장소 안내를 먼저 보세요.
 
 #### [kakao-wiki](https://github.com/treylom/kakao-wiki)
-카카오톡 대화방 내용을 모아 Obsidian 노트로 정리하고, 원하면 요약을 보내는 스킬. Python 3.9 이상이 필요합니다.
+카카오톡 대화방 내용을 모아 Obsidian 노트로 정리하고, 원하면 요약을 보내는 스킬입니다. Python 3.9 이상이 필요합니다.
 
 - macOS는 카카오톡의 대화 내보내기를 자동으로 실행합니다. Windows·WSL은 직접 내보낸 파일을 넣는 방식입니다. Windows 자동 내보내기는 실험 단계입니다.
 - 수집 결과를 저장할 폴더(`--out`)와 로그인 정보 파일은 플러그인 폴더 밖에 두세요. 업데이트하면 플러그인 폴더가 새 것으로 바뀝니다.
 - 버전 번호를 따로 두지 않습니다. 저장소에 커밋이 올라올 때마다 새 버전으로 봅니다.
-- 저장소를 내려받아 스킬 폴더에 넣어 쓰고 계셨다면 둘 중 하나만 두세요.
-- Claude Code에서 설치되고 스킬이 실리는 것까지 확인했습니다. 이 방식으로 대화방을 실제로 수집해 보지는 않았습니다.
+- 이미 저장소를 직접 내려받아 스킬 폴더에 넣어 쓰고 계셨다면 충돌을 막기 위해 둘 중 하나만 남기세요.
+- Claude Code에서 설치되고 스킬이 정상 등록되는 것까지 확인했습니다. 이 방식으로 대화방을 실제로 수집해 보지는 않았습니다.
 
 ### 글쓰기 · 콘텐츠
 
 #### [clone-n-write](https://github.com/treylom/clone-n-write)
-실제 저자의 글쓰기 과정과 문체를 복제하고, 결과를 코드 게이트로 검증해 "나다운 글"을 쓰게 해주는 도구.
-감으로 다듬는 대신 코퍼스 통계와 계량 채점으로 문체를 지킵니다.
+실제 저자의 글쓰기 과정과 문체를 분석해 따라 쓰고, 결과를 자동 검사로 검증해 "나다운 글"을 쓰게 해 주는 도구입니다.
+감으로 다듬는 대신 기존 글의 문체 통계와 수치 채점으로 일관성을 지킵니다.
 
 > **writing-assistant를 쓰고 계셨다면**: clone-n-write가 후속작입니다. 기존 설치는 계속 동작하며, 새로 설치한다면 clone-n-write를 권합니다.
 
 #### [qwen3-tts-claude-skill](https://github.com/treylom/qwen3-tts-claude-skill)
-Qwen3-TTS 설치와 음성 합성 화면(WebUI) 실행을 돕는 명령.
-Claude Code에서 `/qwen3-tts-claude-skill:qwen3-tts` 로 부릅니다. 설치 스크립트는 Linux·WSL 기준으로 작성돼 있습니다.
+Qwen3-TTS 설치와 음성 합성 화면(WebUI) 실행을 돕는 명령입니다.
+Claude Code에서 `/qwen3-tts-claude-skill:qwen3-tts` 로 실행합니다. 설치 스크립트는 Linux·WSL 기준으로 작성돼 있습니다.
 
 ### 학습
 
 #### [lesson](https://github.com/treylom/lesson-skill)
-Claude Code를 1:1 적응형 수업처럼 학습하게 도와주는 도구.
+Claude Code를 1:1 맞춤형 수업처럼 익히도록 도와주는 도구입니다.
 Codex에서는 `lesson-skill` 입니다.
 
 #### [cc-codex-lessons](https://github.com/treylom/lesson-cc-codex)
-Claude Code + Codex 실습을 1:1로 진행하는 인터랙티브 실습 스킬.
+Claude Code + Codex 실습을 1:1로 진행하는 대화형 실습 스킬입니다.
 비개발자 실무자 눈높이로 한 단계씩 진행합니다.
 Codex에서는 플러그인 대신 저장소를 받아 씁니다.
 
-### 스킬 제작 · 워크플로우
+### 스킬 제작 · 작업 흐름
 
 #### [skills-2.0-upgrade](https://github.com/treylom/skills-2.0-upgrade)
-Claude Code 스킬의 품질을 진단하고 Skills 2.0 구조로 업그레이드해주는 도구.
+Claude Code 스킬의 품질을 진단하고 Skills 2.0 구조로 업그레이드해 주는 도구입니다.
 Codex에서는 `skills-2-0-upgrade` 입니다.
 
 #### [tofable-kit](https://github.com/treylom/tofu-harness)
 저장소와 플러그인 이름은 `tofu-harness` 입니다(옛 이름 tofable). Claude Code의 설치 이름만 `tofable-kit` 이고, Codex에서는 `tofu-harness` 입니다.
-에이전트 작업 규칙과 검증 장치를 갖추고 점검해주는 도구.
+에이전트 작업 규칙과 검증 장치를 갖추고 점검해 주는 도구입니다.
 설치 뒤 명령은 `/tofu-harness:tofable` 처럼 `tofu-harness:` 로 시작합니다. `/prompt` 가 있으면 함께 쓰고, 없으면 기본 프롬프팅으로 동작합니다.
 
 ### 에이전트 팀 · 작업 환경
 
-아래 번들은 작업 환경을 바꿉니다.
+아래 도구 묶음은 작업 환경 설정을 함께 바꿉니다.
 
 #### [tofu-at](https://github.com/treylom/tofu-at)
-복잡한 작업을 에이전트 팀으로 분해하고 실행 흐름을 잡아주는 도구.
+복잡한 작업을 에이전트 팀으로 나누고 실행 흐름을 잡아 주는 도구입니다.
 
 #### [thiscode](https://github.com/treylom/ThisCode)
-Claude Code 작업 환경(Discord·Slack 봇, tmux, 훅, 운영 규칙)을 셋업해주는 번들.
+Claude Code 작업 환경(Discord·Slack 봇, 다중 터미널 tmux, 자동 실행 훅, 운영 규칙)을 한 번에 설정해 주는 도구 묶음입니다.
 설치하면 훅이 함께 들어옵니다. 훅은 Discord 봇 세션(`DISCORD_STATE_DIR` 이 있는 세션)에서만 동작하고, 그 밖의 세션에서는 아무 일도 하지 않습니다.
 
 #### [thiscodex](https://github.com/treylom/ThisCodex)
-Codex CLI 에이전트를 Claude Code 봇처럼 운영하게 해주는 번들. 페르소나·vault 규율·멀티에이전트 규칙을 담았습니다.
+Codex CLI 에이전트를 Claude Code 봇처럼 운영하게 해 주는 도구 묶음입니다. 페르소나·Obsidian 볼트 규칙·다중 에이전트 협업 규칙을 담았습니다.
 thiscode와 함께 쓰면 Claude·Codex 혼성 팀을 만들 수 있습니다.
 
-- **Codex CLI용입니다. Claude Code에는 설치하지 마세요.** 훅이 Codex 쪽 경로 변수를 써서, Claude Code에서는 세션을 켤 때와 글을 보낼 때 훅이 실패합니다(2.1.346에서 확인).
+- **Codex CLI용입니다. Claude Code에는 설치하지 마세요.** 자동 실행(훅)이 Codex 전용 경로 변수를 쓰기 때문에, Claude Code에서는 세션을 열거나 메시지를 보낼 때 오류가 납니다(2.1.346에서 확인).
 - 이미 Claude Code에 설치하셨다면 `claude plugin uninstall thiscodex@tofukyung-plugins --keep-data` 로 지우세요.
-- Codex에서는 설치하면 스킬이 실립니다. 플러그인 설치만으로 훅과 봇이 동작하는지는 확인하지 않았습니다. 봇 설정은 저장소 안내를 따르세요.
+- Codex에 설치하면 스킬이 정상 등록됩니다. 플러그인 설치만으로 훅과 봇이 동작하는지는 확인하지 않았습니다. 봇 설정은 저장소 안내를 따르세요.
 
 #### [tofu-hostinger](https://github.com/treylom/tofu-hostinger)
-Hostinger VPS에 Claude Code 봇을 올리는 과정을 한 단계씩 안내해 주는 도구.
+Hostinger VPS에 Claude Code 봇을 올리는 과정을 한 단계씩 안내해 주는 도구입니다.
 자동 설치가 아닙니다. 사람이 명령을 실행하면 결과를 읽고 다음 단계를 알려 줍니다.
 
 ## 다른 방법으로 설치하는 것
@@ -262,16 +262,16 @@ Claude Code를 배우는 단계에서 실제 운영 단계까지 올라가고 �
 [lesson](https://github.com/treylom/lesson-skill)으로 사용 감각을 익히고, [skills-2.0-upgrade](https://github.com/treylom/skills-2.0-upgrade)로 내가 만든 스킬을 점검한 다음, [tofu-at](https://github.com/treylom/tofu-at)으로 여러 에이전트를 묶어 운영합니다.
 
 ### 3. 글 → 음성 → 보관
-텍스트를 음성과 아카이브까지 연결하고 싶을 때 맞는 조합입니다.
+텍스트를 음성 파일과 자료 보관까지 연결하고 싶을 때 맞는 조합입니다.
 [clone-n-write](https://github.com/treylom/clone-n-write)로 글의 메시지와 문체를 먼저 다듬고, [qwen3-tts-claude-skill](https://github.com/treylom/qwen3-tts-claude-skill)로 음성 버전을 만든 뒤, [km](https://github.com/treylom/knowledge-manager)으로 원고와 참고 자료를 함께 정리합니다.
 
 ### 4. 조사 → 지식 정리
 깊이 있는 조사 결과를 체계적으로 남기고 싶을 때 맞는 조합입니다.
-[ouroboros](https://github.com/treylom/ouroboros/tree/km-main)의 SearchFlow로 근거가 달린 보고서를 만들고, [km](https://github.com/treylom/knowledge-manager)으로 소스와 분석을 Obsidian에 정리한 뒤, [clone-n-write](https://github.com/treylom/clone-n-write)로 독자에게 맞는 글로 바꿉니다.
+[ouroboros](https://github.com/treylom/ouroboros/tree/km-main)의 SearchFlow로 근거가 달린 보고서를 만들고, [km](https://github.com/treylom/knowledge-manager)으로 출처 자료와 분석을 Obsidian에 정리한 뒤, [clone-n-write](https://github.com/treylom/clone-n-write)로 독자에게 맞는 글로 바꿉니다.
 
 ### 5. 작업 환경 → 에이전트 팀
 여러 에이전트가 함께 일하는 환경을 만들고 싶을 때 맞는 조합입니다.
-[thiscode](https://github.com/treylom/ThisCode)로 Claude Code 운영 환경을 셋업하고, [thiscodex](https://github.com/treylom/ThisCodex)로 Codex 에이전트를 같은 규칙 아래 합류시킨 뒤, [tofu-at](https://github.com/treylom/tofu-at)으로 작업을 나눠 실행합니다.
+[thiscode](https://github.com/treylom/ThisCode)로 Claude Code 운영 환경을 설정하고, [thiscodex](https://github.com/treylom/ThisCodex)로 Codex 에이전트를 같은 규칙 아래 합류시킨 뒤, [tofu-at](https://github.com/treylom/tofu-at)으로 작업을 나눠 실행합니다.
 
 ## Requirements
 
