@@ -11,17 +11,15 @@
       "source": {
         "source": "url",
         "url": "https://github.com/treylom/prompt-engineering-skills.git"
-      },
-      "version": "3.6.1"
+      }
     },
     {
       "name": "km",
-      "description": "자료를 수집해 지식 자산으로 정리해주는 도구",
+      "description": "자료를 모아 Obsidian·Notion 노트로 정리하고 볼트를 검색해주는 도구",
       "source": {
         "source": "url",
         "url": "https://github.com/treylom/knowledge-manager.git"
-      },
-      "version": "1.8.20"
+      }
     },
     {
       "name": "tofu-at",
@@ -29,8 +27,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/treylom/tofu-at.git"
-      },
-      "version": "2.0.1"
+      }
     },
     {
       "name": "skills-2-0-upgrade",
@@ -38,17 +35,15 @@
       "source": {
         "source": "url",
         "url": "https://github.com/treylom/skills-2.0-upgrade.git"
-      },
-      "version": "1.0.0"
+      }
     },
     {
       "name": "qwen3-tts-claude-skill",
-      "description": "텍스트를 음성 콘텐츠로 바꿔주는 도구",
+      "description": "Qwen3-TTS 설치와 음성 합성 화면(WebUI) 실행을 돕는 명령",
       "source": {
         "source": "url",
         "url": "https://github.com/treylom/qwen3-tts-claude-skill.git"
-      },
-      "version": "1.0.0"
+      }
     },
     {
       "name": "clone-n-write",
@@ -56,8 +51,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/treylom/clone-n-write.git"
-      },
-      "version": "2.2.0"
+      }
     },
     {
       "name": "lesson-skill",
@@ -65,17 +59,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/treylom/lesson-skill.git"
-      },
-      "version": "1.0.1"
-    },
-    {
-      "name": "searchflow",
-      "description": "질문을 여러 갈래로 쪼개 근거를 모으고, 약한 갈래만 다시 조사해 인용이 달린 보고서를 만들어주는 도구",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/treylom/deep-research.git"
-      },
-      "version": "3.0.4"
+      }
     },
     {
       "name": "cc-codex-lessons",
@@ -83,44 +67,64 @@
       "source": {
         "source": "url",
         "url": "https://github.com/treylom/lesson-cc-codex.git"
-      },
-      "version": "0.2.2"
+      }
+    },
+    {
+      "name": "ouroboros",
+      "description": "요청을 인터뷰로 다듬고 실행·평가하는 도구 + 최신 SearchFlow. Q00/ouroboros(MIT)를 고쳐 만든 treylom 갈래(km-main)입니다. MCP 서버 2개와 훅을 켭니다. 익명 사용 통계를 보냅니다(끄기: DO_NOT_TRACK=1). 원본 ouroboros 와 함께 설치하지 마세요",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/treylom/ouroboros.git",
+        "ref": "km-main"
+      }
+    },
+    {
+      "name": "searchflow",
+      "description": "[보관용 옛 판] 단독 SearchFlow. 더 갱신하지 않습니다. 최신 SearchFlow는 ouroboros 플러그인에 있습니다",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/treylom/searchflow.git"
+      }
     },
     {
       "name": "tofable-kit",
-      "description": "일 잘하는 방식(분해→프롬프트 정제→증거 실행→정직한 마감)을 스킬로 장착해주는 도구 — /prompt와 함께 쓰면 연동, 없으면 기본 프롬프팅으로",
+      "description": "tofu-harness(옛 이름 tofable). 에이전트 작업 규칙과 검증 장치를 갖추고 점검해주는 도구. /prompt 가 있으면 함께 씁니다",
       "source": {
         "source": "url",
-        "url": "https://github.com/treylom/tofable.git"
-      },
-      "version": "0.1.0"
+        "url": "https://github.com/treylom/tofu-harness.git"
+      }
     },
     {
       "name": "thiscode",
-      "description": "Claude Code 작업 환경(Discord 봇·tmux·훅·운영 규칙)을 한 번에 셋업해주는 번들",
+      "description": "Claude Code 작업 환경(Discord·Slack 봇, tmux, 훅, 운영 규칙)을 셋업해주는 번들. 설치하면 훅이 켜집니다",
       "source": {
         "source": "url",
         "url": "https://github.com/treylom/ThisCode.git"
-      },
-      "version": "1.4.1"
+      }
     },
     {
       "name": "thiscodex",
-      "description": "Codex CLI 에이전트를 Claude Code 봇처럼 운영하게 해주는 페르소나·규율 번들",
+      "description": "Codex CLI 에이전트를 Claude Code 봇처럼 운영하게 해주는 페르소나·규율 번들. 설치하면 훅이 켜집니다",
       "source": {
         "source": "url",
         "url": "https://github.com/treylom/ThisCodex.git"
-      },
-      "version": "1.1.2"
+      }
     },
     {
       "name": "tofugraph",
+      "description": "Obsidian 지식 그래프 위 GraphRAG 검색 구축·운영 (Claude: /tofugraph:links 등 · Codex: $tofugraph-links 등)",
       "source": {
         "source": "url",
         "url": "https://github.com/treylom/tofugraph.git"
-      },
-      "description": "Obsidian 지식 그래프 위 GraphRAG 검색 구축·운영 (Claude: /tofugraph:links 등 · Codex: $tofugraph-links 등)",
-      "version": "0.4.1"
+      }
+    },
+    {
+      "name": "tofu-hostinger",
+      "description": "Hostinger VPS 에 Claude Code 봇을 올리는 단계별 설치 코파일럿 — :vps·:cc·:bot·:std-bot 4루트, 실측 기반 함정 안내",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/treylom/tofu-hostinger.git"
+      }
     }
   ]
 }
