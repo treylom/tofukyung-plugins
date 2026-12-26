@@ -87,8 +87,8 @@
       }
     },
     {
-      "name": "tofable-kit",
-      "description": "tofu-harness(옛 이름 tofable). 에이전트 작업 규칙과 검증 장치를 갖추고 점검해주는 도구. /prompt 가 있으면 함께 씁니다",
+      "name": "tofu-harness",
+      "description": "에이전트 작업 규칙과 검증 장치를 갖추고 점검해주는 도구. /prompt 가 있으면 함께 씁니다",
       "source": {
         "source": "url",
         "url": "https://github.com/treylom/tofu-harness.git"

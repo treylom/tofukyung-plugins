@@ -51,7 +51,8 @@ Codex에서 다른 점은 다음과 같습니다.
 
 - `lesson` 은 Codex에서 `lesson-skill` 이라는 이름으로 설치합니다.
 - `skills-2.0-upgrade` 는 Codex에서 `skills-2-0-upgrade` 라는 이름으로 설치합니다. 플러그인 이름에 점을 쓸 수 없기 때문입니다.
-- `tofable-kit` 은 지금 Codex에서 설치되지 않습니다. 목록의 이름과 플러그인 안의 이름(`tofu-harness`)이 달라 Codex가 거절합니다.
+- `tofable-kit` 은 Codex에서 `tofu-harness` 라는 이름으로 설치합니다. 스킬만 실립니다.
+- `cc-codex-lessons` 는 Codex에 설치하면 도움말만 실리고 본 강의 스킬은 실리지 않습니다. Codex에서는 [저장소](https://github.com/treylom/lesson-cc-codex)를 받아 그 폴더에서 시작하세요.
 - `qwen3-tts-claude-skill` 은 Claude Code용 명령입니다. Codex에서는 설치되어도 실리는 기능이 없습니다.
 - `kakao-wiki` 는 Codex 목록에 없습니다. 시험해 보니 설치는 되지만 스킬이 실리지 않았습니다.
 
@@ -208,6 +209,7 @@ Codex에서는 `lesson-skill` 입니다.
 #### [cc-codex-lessons](https://github.com/treylom/lesson-cc-codex)
 Claude Code + Codex 실습을 1:1로 진행하는 인터랙티브 실습 스킬.
 비개발자 실무자 눈높이로 한 단계씩 진행합니다.
+Codex에서는 플러그인 대신 저장소를 받아 씁니다.
 
 ### 스킬 제작 · 워크플로우
 
@@ -216,7 +218,7 @@ Claude Code 스킬의 품질을 진단하고 Skills 2.0 구조로 업그레이�
 Codex에서는 `skills-2-0-upgrade` 입니다.
 
 #### [tofable-kit](https://github.com/treylom/tofu-harness)
-저장소와 플러그인 이름은 `tofu-harness` 입니다(옛 이름 tofable). 설치 이름만 `tofable-kit` 입니다.
+저장소와 플러그인 이름은 `tofu-harness` 입니다(옛 이름 tofable). Claude Code의 설치 이름만 `tofable-kit` 이고, Codex에서는 `tofu-harness` 입니다.
 에이전트 작업 규칙과 검증 장치를 갖추고 점검해주는 도구.
 설치 뒤 명령은 `/tofu-harness:tofable` 처럼 `tofu-harness:` 로 시작합니다. `/prompt` 가 있으면 함께 쓰고, 없으면 기본 프롬프팅으로 동작합니다.
 
